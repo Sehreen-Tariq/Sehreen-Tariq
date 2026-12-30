@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi there, I'm Sahreen! 👋
+CSE Student | AI & ML Enthusiast | Programmer
+Welcome to my GitHub! I'm a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning, passionate about programming, technology and building practical solutions.
 
-<!--
-**Sehreen-Tariq/Sehreen-Tariq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Pursuing CSE with a specialisation in AI & ML
+💻 Learning C programming and software development
+🤖 Exploring Artificial Intelligence and Machine Learning
+🌐 Interested in IoT and Embedded Systems
+🚀 Building projects and continuously learning new technologies
+🛠️ Skills & Interests
+C Programming
+HTML, CSS and JavaScript
+Artificial Intelligence & Machine Learning
+Internet of Things (IoT)
+Problem Solving
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
