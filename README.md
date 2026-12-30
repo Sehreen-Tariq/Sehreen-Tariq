@@ -1,4 +1,4 @@
-# Hi there, I'm Sehreen Tariq! 👋
+# Hi there, I'm Sahreen Tariq! 👋
 
 🎓 Computer Science Engineering Student | AI & ML
 
