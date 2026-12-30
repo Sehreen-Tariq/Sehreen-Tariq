@@ -1,16 +1,35 @@
-Hi there, I'm Sahreen! 👋
-CSE Student | AI & ML Enthusiast | Programmer
-Welcome to my GitHub! I'm a Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning, passionate about programming, technology and building practical solutions.
+# Hi there, I'm Sehreen Tariq! 👋
 
-🎓 Pursuing CSE with a specialisation in AI & ML
-💻 Learning C programming and software development
-🤖 Exploring Artificial Intelligence and Machine Learning
-🌐 Interested in IoT and Embedded Systems
-🚀 Building projects and continuously learning new technologies
-🛠️ Skills & Interests
-C Programming
-HTML, CSS and JavaScript
-Artificial Intelligence & Machine Learning
-Internet of Things (IoT)
-Problem Solving
+🎓 Computer Science Engineering Student | AI & ML
 
+## 👩‍💻 About Me
+
+- 🎓 Pursuing Computer Science Engineering with
+  a specialization in Artificial Intelligence and Machine Learning.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Exploring Python and software development.
+- 🌱 Continuously learning and building new projects.
+- 🚀 Passionate about using technology to solve real-world problems.
+
+## 🛠️ Skills & Technologies
+
+- Python
+- C Programming
+- Git & GitHub
+- Artificial Intelligence & Machine Learning (Learning)
+
+## 🚀 Projects
+
+### 🏥 HealthVault
+An AI-powered digital health records platform
+designed to simplify medical record management.
+
+🔗 [View Live Website](https://straight-health-vault-sync.base44.app/)
+
+## 🔗 Connect With Me
+
+- LinkedIn: [Sehreen Tariq](https://www.linkedin.com/in/sahreen-tariq-b22b0643b/)
+
+---
+
+✨ Thanks for visiting my profile!
